@@ -1,0 +1,78 @@
+﻿@model Employee
+@{
+    ViewData["Title"] = "Details";
+}
+
+@section Styles {
+    <style>
+        .details-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .details-header {
+            text-align: center;
+            color: #343a40;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .btn + .btn {
+            margin-left: 10px;
+        }
+    </style>
+}
+
+<div class="container mt-5">
+    <div class="details-container">
+        <h2 class="details-header">Department Employee</h2>
+        <div class="form-group">
+            <label asp-for="Id" class="col-form-label"></label>
+            <input readonly asp-for="Id" class="form-control" />
+            <span asp-validation-for="Id" class="text-danger"></span>
+        </div>
+        <div class="form-group">
+            <label asp-for="name" class="col-form-label"></label>
+            <input readonly asp-for="name" class="form-control" />
+            <span asp-validation-for="name" class="text-danger"></span>
+        </div>
+        <div class="form-group">
+            <label asp-for="age" class="col-form-label"></label>
+            <input readonly asp-for="age" class="form-control" />
+            <span asp-validation-for="age" class="text-danger"></span>
+        </div>
+        <div class="form-group">
+            <label asp-for="Salary" class="col-form-label"></label>
+            <input readonly asp-for="Salary" class="form-control" />
+            <span asp-validation-for="Salary" class="text-danger"></span>
+        </div>
+        <div class="form-group">
+            <label asp-for="Description" class="col-form-label"></label>
+            <input readonly asp-for="Description" class="form-control" />
+            <span asp-validation-for="Description" class="text-danger"></span>
+        </div>
+        <div class="form-group">
+            <label asp-for="DepartmentId" class="col-form-label"></label>
+            <input readonly asp-for="DepartmentId" class="form-control" />
+            <span asp-validation-for="DepartmentId" class="text-danger"></span>
+        </div>
+
+        @* View Department Button *@
+        @if (Model.DepartmentId != null)
+        {
+            <a asp-controller="Department" asp-action="Details" asp-route-id="@Model.DepartmentId" class="btn btn-info">
+                <i class="fas fa-building"></i> View Department
+            </a>
+        }
+
+        <a asp-controller="Employee" asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit</a>
+        <a asp-controller="Employee" asp-action="IndexEmployee" class="btn btn-light">Back To List</a>
+    </div>
+</div>

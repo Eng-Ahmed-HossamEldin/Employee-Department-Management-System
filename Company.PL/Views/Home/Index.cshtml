@@ -1,0 +1,81 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<style>
+    .hero-section {
+        background: linear-gradient(135deg, #4f46e5, #3b82f6);
+        color: white;
+        padding: 60px 20px;
+        border-radius: 15px;
+    }
+
+    .founders-section h2 {
+        color: #1f2937;
+        margin-bottom: 30px;
+    }
+
+    .founder-card {
+        transition: transform 0.3s, box-shadow 0.3s;
+        border: none;
+        border-radius: 15px;
+    }
+
+    .founder-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .founder-card .card-body {
+        background-color: #f8f9fa;
+        border-radius: 0 0 15px 15px;
+    }
+
+    .founder-role {
+        font-style: italic;
+        color: #6c757d;
+    }
+</style>
+
+<div class="container mt-5">
+    <div class="text-center hero-section">
+        <h1 class="display-4 fw-bold">Welcome to ThreePillars Software Company</h1>
+        <p class="lead mt-3">Innovating the future, one line of code at a time.</p>
+        <p class="lead mt-3">Crafting software solutions, powered by three pillars of innovation.</p>
+    </div>
+
+    <div class="founders-section mt-5 text-center">
+        <h2 class="fw-semibold">Meet the Founders</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-4">
+                <div class="card founder-card shadow-sm mb-4">
+                    <div class="card-body">
+                        <h5 class="card-title">Abdelrahman Ali</h5>
+                        <p class="text-muted">ID: 20223940</p>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card founder-card shadow-sm mb-4">
+                    <div class="card-body">
+                        <h5 class="card-title">Mohamed Abdulfatah</h5>
+                        <p class="text-muted">ID: 20224655</p>
+                       
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card founder-card shadow-sm mb-4">
+                    <div class="card-body">
+                        <h5 class="card-title">Ahmed Hossameldin</h5>
+                        <p class="text-muted">ID: 20224543</p>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

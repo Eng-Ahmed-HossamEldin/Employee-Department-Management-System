@@ -1,0 +1,64 @@
+﻿@model Department
+@{
+    ViewData["Title"] = "Details2";
+}
+
+@section Styles {
+    <style>
+        .details-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .details-header {
+            text-align: center;
+            color: #343a40;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .btn + .btn {
+            margin-left: 10px;
+        }
+    </style>
+}
+
+<div class="container mt-5">
+    <div class="details-container">
+        <h2 class="details-header">Department Details</h2>
+        <div class="form-group">
+            <label asp-for="Id" class="col-form-label"></label>
+            <input readonly asp-for="Id" class="form-control-plaintext" />
+        </div>
+        <div class="form-group">
+            <label asp-for="Code" class="col-form-label"></label>
+            <input readonly asp-for="Code" class="form-control-plaintext" />
+        </div>
+        <div class="form-group">
+            <label asp-for="name" class="col-form-label"></label>
+            <input readonly asp-for="name" class="form-control-plaintext" />
+        </div>
+        <div class="form-group">
+            <label asp-for="CreatedAt" class="col-form-label"></label>
+            <input readonly asp-for="CreatedAt" class="form-control-plaintext" />
+        </div>
+
+        <div class="text-end">
+            <a asp-controller="Department" asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">
+                <i class="fas fa-edit"></i> Edit
+            </a>
+            <a asp-controller="Employee" asp-action="IndexEmployee" class="btn btn-secondary">
+                <i class="fas fa-arrow-left"></i> Back To List
+            </a>
+        </div>
+    </div>
+</div>
+
+
