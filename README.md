@@ -19,16 +19,3 @@ The solution (`Company.DAL.sln`) is divided into three main projects:
 *   **ASP.NET Core MVC**
 *   **Entity Framework Core**
 *   **HTML/CSS/Bootstrap** (Views)
-
-## 📦 How to Run Locally
-1.  Clone the repository:
-    ```bash
-    git clone https://github.com/Eng-Ahmed-HossamEldin/Employee-Department-Management-System.git
-    ```
-2.  Open the `Company.DAL.sln` solution file in Visual Studio.
-3.  Update the connection string in `Company.PL/appsettings.json` to point to your local SQL Server instance.
-4.  Open the Package Manager Console (PMC), set `Company.DAL` as the Default Project, and run:
-    ```powershell
-    Update-Database
-    ```
-5.  Set `Company.PL` as the Startup Project and hit `F5` to run the application.
